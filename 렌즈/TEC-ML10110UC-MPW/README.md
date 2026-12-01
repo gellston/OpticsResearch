@@ -6,7 +6,7 @@
 제조사: 'Computar'
 렌즈타입: '텔레센트릭 렌즈 (Telecentric)'
 배율: '1x'
-WD_mm: '102.5 ~ 117.5'
+WD_mm: '102.5mm - 117.5mm'
 FOV: '카메라 + 렌즈 조합 시 산출'
 NA: null
 이미지서클: '2/3'
@@ -19,7 +19,7 @@ Optical_Resolution: null
 
 # 렌즈 · TEC-ML10110UC-MPW
 
-> **요약** | Computar · 텔레센트릭 렌즈 · 배율 1x · WD 102.5 ~ 117.5 mm · F/6.5
+> **요약** | Computar · 텔레센트릭 렌즈 · 배율 1x · WD 102.5mm - 117.5mm mm · F/6.5
 
 ## 렌즈 타입
 
@@ -35,7 +35,7 @@ Optical_Resolution: null
 | 해상도 | 8 MP |
 | 초점거리 | — |
 | 배율 | 1x |
-| WD (mm) | 102.5 ~ 117.5 |
+| WD (mm) | 102.5mm - 117.5mm |
 | FOV | 카메라 + 렌즈 조합 시 산출 |
 | Optical Resolution (광학 분해능) | — |
 | F/# | 6.5 |
@@ -55,7 +55,7 @@ Optical_Resolution: null
 | 초점거리 | — |
 | F/# | 6.5 |
 | 배율 | 1x |
-| WD (mm) | 102.5 ~ 117.5 |
+| WD (mm) | 102.5mm - 117.5mm |
 | 이미지 서클 | 2/3 |
 | 마운트 | — |
 | 설명(원문) | 8MP, 2/3" 1X Magnification, F6.5 Motorized Telecentric Lens |
@@ -65,7 +65,7 @@ Optical_Resolution: null
 - **FOV** = 센서 사이즈(mm) ÷ 배율. 배율이 범위로 표기된 렌즈는 WD에 따라 FOV도 범위로 변합니다.
 - **시스템 분해능** = 픽셀 사이즈(µm) ÷ 배율. 렌즈의 광학 분해능이 이를 충족해야 합니다.
 - **WD**는 렌즈 전면에서 촬영 대상까지의 거리이며, O/I(Overall Length)와 함께 기구 설계에 사용합니다.
-- 이 렌즈: 배율 **1x**, WD **102.5 ~ 117.5 mm**, 초점거리 **—**, 이미지 서클 **2/3**, 마운트 **—**
+- 이 렌즈: 배율 **1x**, WD **102.5mm - 117.5mm mm**, 초점거리 **—**, 이미지 서클 **2/3**, 마운트 **—**
 
 ## 다운로드 · 출처
 

@@ -6,7 +6,7 @@
 제조사: 'Computar'
 렌즈타입: '줌 렌즈 (Zoom)'
 배율: null
-WD_mm: '9 ~ 50'
+WD_mm: '500 ~ ∞'
 FOV: '카메라 + 렌즈 조합 시 산출'
 마운트: 'CS'
 이미지서클: '1/2.7'
@@ -19,7 +19,7 @@ Optical_Resolution: null
 
 # 렌즈 · A3Z2812CS-MPWIR
 
-> **요약** | Computar · 줌 렌즈 · WD 9 ~ 50 mm · 2.8-8.5mm · F/1.2 · CS-Mount
+> **요약** | Computar · 줌 렌즈 · WD 500 ~ ∞ mm · 2.8-8.5mm · F/1.2 · CS-Mount
 
 ## 렌즈 타입
 
@@ -35,7 +35,7 @@ Optical_Resolution: null
 | 해상도 | 5 MP |
 | 초점거리 | 2.8-8.5mm |
 | 배율 | — |
-| WD (mm) | 9 ~ 50 |
+| WD (mm) | 500 ~ ∞ |
 | FOV | 카메라 + 렌즈 조합 시 산출 |
 | Optical Resolution (광학 분해능) | — |
 | F/# | 1.2 |
@@ -55,7 +55,7 @@ Optical_Resolution: null
 | 초점거리 | 2.8-8.5mm |
 | F/# | 1.2 |
 | 배율 | — |
-| WD (mm) | 9 ~ 50 |
+| WD (mm) | 500 ~ ∞ |
 | 이미지 서클 | 1/2.7 |
 | 마운트 | CS |
 | 설명(원문) | 5MP, 1/2.7" 2.8-8.5mm F1.2 Varifocal Lens, HD Series Manual iris, IR corrected (CS-Mount) |
@@ -65,7 +65,7 @@ Optical_Resolution: null
 - **FOV** = 센서 사이즈(mm) ÷ 배율. 배율이 범위로 표기된 렌즈는 WD에 따라 FOV도 범위로 변합니다.
 - **시스템 분해능** = 픽셀 사이즈(µm) ÷ 배율. 렌즈의 광학 분해능이 이를 충족해야 합니다.
 - **WD**는 렌즈 전면에서 촬영 대상까지의 거리이며, O/I(Overall Length)와 함께 기구 설계에 사용합니다.
-- 이 렌즈: 배율 **—**, WD **9 ~ 50 mm**, 초점거리 **2.8-8.5mm**, 이미지 서클 **1/2.7**, 마운트 **CS**
+- 이 렌즈: 배율 **—**, WD **500 ~ ∞ mm**, 초점거리 **2.8-8.5mm**, 이미지 서클 **1/2.7**, 마운트 **CS**
 
 ## 다운로드 · 출처
 

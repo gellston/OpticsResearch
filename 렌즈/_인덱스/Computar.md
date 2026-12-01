@@ -53,10 +53,10 @@
 | [TEC-M60110MPC](../TEC-M60110MPC/README.md) | Computar | Telecentric | 텔레센트릭 렌즈 (Telecentric) | 110mm | — | — | 2/3 | C | 6.0x | Telecentric | https://www.computar.com/series/telecentric|
 | [TEC-M6065MP](../TEC-M6065MP/README.md) | Computar | Telecentric | 텔레센트릭 렌즈 (Telecentric) | 65mm | — | — | 2/3 | C | 6.0x | Telecentric | https://www.computar.com/series/telecentric|
 | [TEC-M6065MPC](../TEC-M6065MPC/README.md) | Computar | Telecentric | 텔레센트릭 렌즈 (Telecentric) | 65mm | — | — | 2/3 | C | 6.0x | Telecentric | https://www.computar.com/series/telecentric|
-| [TEC-ML025139UC-MPW](../TEC-ML025139UC-MPW/README.md) | Computar | Telecentric | 텔레센트릭 렌즈 (Telecentric) | — | 119 ~ 159 | F6.5 | 2/3 | — | 0.25x | LensConnect Telecentric Series | https://www.computar.com/series/lensconnect|
-| [TEC-ML05132UC-MPW](../TEC-ML05132UC-MPW/README.md) | Computar | Telecentric | 텔레센트릭 렌즈 (Telecentric) | — | 122 ~ 142 | F6.5 | 2/3 | — | 0.5x | LensConnect Telecentric Series | https://www.computar.com/series/lensconnect|
-| [TEC-ML10110UC-MPW](../TEC-ML10110UC-MPW/README.md) | Computar | Telecentric | 텔레센트릭 렌즈 (Telecentric) | — | 102.5 ~ 117.5 | F6.5 | 2/3 | — | 1x | LensConnect Telecentric Series | https://www.computar.com/series/lensconnect|
-| [TEC-ML2071UC-MPW](../TEC-ML2071UC-MPW/README.md) | Computar | Telecentric | 텔레센트릭 렌즈 (Telecentric) | — | 66 ~ 76 | F6.5 | 2/3 | — | 2x | LensConnect Telecentric Series | https://www.computar.com/series/lensconnect|
+| [TEC-ML025139UC-MPW](../TEC-ML025139UC-MPW/README.md) | Computar | Telecentric | 텔레센트릭 렌즈 (Telecentric) | — | 119mm - 159mm | F6.5 | 2/3 | — | 0.25x | LensConnect Telecentric Series | https://www.computar.com/series/lensconnect|
+| [TEC-ML05132UC-MPW](../TEC-ML05132UC-MPW/README.md) | Computar | Telecentric | 텔레센트릭 렌즈 (Telecentric) | — | 122mm - 142mm | F6.5 | 2/3 | — | 0.5x | LensConnect Telecentric Series | https://www.computar.com/series/lensconnect|
+| [TEC-ML10110UC-MPW](../TEC-ML10110UC-MPW/README.md) | Computar | Telecentric | 텔레센트릭 렌즈 (Telecentric) | — | 102.5mm - 117.5mm | F6.5 | 2/3 | — | 1x | LensConnect Telecentric Series | https://www.computar.com/series/lensconnect|
+| [TEC-ML2071UC-MPW](../TEC-ML2071UC-MPW/README.md) | Computar | Telecentric | 텔레센트릭 렌즈 (Telecentric) | — | 66mm - 76mm | F6.5 | 2/3 | — | 2x | LensConnect Telecentric Series | https://www.computar.com/series/lensconnect|
 | [TEC-V0345165MPY-WI](../TEC-V0345165MPY-WI/README.md) | Computar | Telecentric | 텔레센트릭 렌즈 (Telecentric) | 165.2mm | — | — | 1.1 | C | 0.345x | LensConnect Telecentric Series | https://www.computar.com/series/telecentric|
 | [TEC-V05110MPW](../TEC-V05110MPW/README.md) | Computar | Telecentric | 텔레센트릭 렌즈 (Telecentric) | 110mm | — | — | 1 | C | 5x | LensConnect Telecentric Series | https://www.computar.com/series/telecentric|
 | [TEC-V0565MPW](../TEC-V0565MPW/README.md) | Computar | Telecentric | 텔레센트릭 렌즈 (Telecentric) | 65mm | — | — | 1 | C | 5x | LensConnect Telecentric Series | https://www.computar.com/series/telecentric|
@@ -181,26 +181,26 @@
 
 | 모델명 | 제조사 | 소분류 | 렌즈타입 | 초점거리 | WD(mm) | F/# | 이미지서클 | 마운트 | 배율 | 시리즈 | 출처|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---|
-| [A3Z2812CS-MPWIR](../A3Z2812CS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 2.8-8.5mm | 9 ~ 50 | F1.2 | 1/2.7 | CS | — | A Series 5MP Varifocal | https://www.computar.com/series/a5|
-| [A4Z1214CS-MPIR](../A4Z1214CS-MPIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 12.5-50mm | 8.5 ~ 50 | F1.4 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/lensconnect-ml-series|
-| [A4Z2812CS-MPIR](../A4Z2812CS-MPIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 2.8-10mm | — | F1.2 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/lensconnect-ml-series|
-| [A6Z8516CS-MP](../A6Z8516CS-MP/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 8.5-50mm | 2.8 ~ 10 | F1.6 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/a3|
-| [AG3Z2812FCS-MPWIR](../AG3Z2812FCS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 2.8-8.5mm | — | F1.2 | 1/2.7 | CS | — | A Series 5MP Varifocal | https://www.computar.com/series/a5|
-| [AG3Z2812KCS-MPWIR](../AG3Z2812KCS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 2.8-8.5mm | 9 ~ 50 | F1.2 | 1/2.7 | CS | — | A Series 5MP Varifocal | https://www.computar.com/series/a5|
+| [A3Z2812CS-MPWIR](../A3Z2812CS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 2.8-8.5mm | 500 ~ ∞ | F1.2 | 1/2.7 | CS | — | A Series 5MP Varifocal | https://www.computar.com/series/a5|
+| [A4Z1214CS-MPIR](../A4Z1214CS-MPIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 12.5-50mm | — | F1.4 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/lensconnect-ml-series|
+| [A4Z2812CS-MPIR](../A4Z2812CS-MPIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 2.8-10mm | 500 ~ ∞ | F1.2 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/lensconnect-ml-series|
+| [A6Z8516CS-MP](../A6Z8516CS-MP/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 8.5-50mm | 1000 ~ ∞ | F1.6 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/a3|
+| [AG3Z2812FCS-MPWIR](../AG3Z2812FCS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 2.8-8.5mm | 500 ~ ∞ | F1.2 | 1/2.7 | CS | — | A Series 5MP Varifocal | https://www.computar.com/series/a5|
+| [AG3Z2812KCS-MPWIR](../AG3Z2812KCS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 2.8-8.5mm | — | F1.2 | 1/2.7 | CS | — | A Series 5MP Varifocal | https://www.computar.com/series/a5|
 | [AG3Z2812TCS-MPWIR](../AG3Z2812TCS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 2.8-8.5mm | — | F1.2 | 1/2.7 | CS | — | A Series 5MP Varifocal | https://www.computar.com/series/i-cs|
 | [AG3Z3112FCS-MPIR](../AG3Z3112FCS-MPIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 3.1-8mm | — | F1.2 | 1/2.7 | CS | — | A Series 5MP Varifocal | https://www.computar.com/series/a3|
-| [AG4Z1214FCS-MPIR](../AG4Z1214FCS-MPIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 12.5-50mm | 8.5 ~ 50 | F1.4 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/lensconnect-ml-series|
-| [AG4Z1214KCS-MPIR](../AG4Z1214KCS-MPIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 12.5-50mm | 12.5 ~ 50 | F1.4 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/lensconnect-ml-series|
-| [AG4Z2812FCS-MPIR](../AG4Z2812FCS-MPIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 2.8-10mm | — | F1.2 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/a3|
-| [AG4Z2812KCS-MPIR](../AG4Z2812KCS-MPIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 2.8-10mm | 2.8 ~ 10 | F1.2 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/a3|
-| [AG6Z8516FCS-MP](../AG6Z8516FCS-MP/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 8.5-50mm | 2.8 ~ 10 | F1.6 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/a3|
-| [AG6Z8516KCS-MP](../AG6Z8516KCS-MP/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 8.5-50mm | 8.5 ~ 50 | F1.6 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/a3|
+| [AG4Z1214FCS-MPIR](../AG4Z1214FCS-MPIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 12.5-50mm | — | F1.4 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/lensconnect-ml-series|
+| [AG4Z1214KCS-MPIR](../AG4Z1214KCS-MPIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 12.5-50mm | — | F1.4 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/lensconnect-ml-series|
+| [AG4Z2812FCS-MPIR](../AG4Z2812FCS-MPIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 2.8-10mm | 500 ~ ∞ | F1.2 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/a3|
+| [AG4Z2812KCS-MPIR](../AG4Z2812KCS-MPIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 2.8-10mm | 500 ~ ∞ | F1.2 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/a3|
+| [AG6Z8516FCS-MP](../AG6Z8516FCS-MP/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 8.5-50mm | — | F1.6 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/a3|
+| [AG6Z8516KCS-MP](../AG6Z8516KCS-MP/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 8.5-50mm | — | F1.6 | 1/2.7 | CS | — | A Series 3MP Varifocal | https://www.computar.com/series/a3|
 | [E17Z8816PDC-MP](../E17Z8816PDC-MP/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 8.8-150mm | — | — | 1/1.8 | C | — | ITS Lens Series | https://www.computar.com/series/its|
-| [EG3Z3915KCS-MPWIR](../EG3Z3915KCS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 3.9-10mm | 3.9 ~ 10 | F1.5 | 1/1.8 | CS | — | P-Iris | https://www.computar.com/series/p-iris|
+| [EG3Z3915KCS-MPWIR](../EG3Z3915KCS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 3.9-10mm | 3000 ~ ∞ | F1.5 | 1/1.8 | CS | — | P-Iris | https://www.computar.com/series/p-iris|
 | [EG3Z3915TCS-MPWIR](../EG3Z3915TCS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 3.9-10mm | — | F1.5 | 1/1.8 | CS | — | P-Iris | https://www.computar.com/series/i-cs|
 | [EG6Z0915KCS-MPWIR](../EG6Z0915KCS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 9.0-50mm | — | F1.5 | 1/1.8 | CS | — | P-Iris | https://www.computar.com/series/p-iris|
-| [EG6Z0915TCS-MPWIR](../EG6Z0915TCS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 9.0-50mm | 3.9 ~ 10 | F1.5 | 1/1.8 | CS | — | P-Iris | https://www.computar.com/series/i-cs|
-| [EG7Z1519KCS-MPWIR](../EG7Z1519KCS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 15-100mm | — | F1.9 | 1/1.8 | CS | — | P-Iris | https://www.computar.com/series/p-iris|
+| [EG6Z0915TCS-MPWIR](../EG6Z0915TCS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 9.0-50mm | — | F1.5 | 1/1.8 | CS | — | P-Iris | https://www.computar.com/series/i-cs|
+| [EG7Z1519KCS-MPWIR](../EG7Z1519KCS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 15-100mm | 500 ~ ∞ | F1.9 | 1/1.8 | CS | — | P-Iris | https://www.computar.com/series/p-iris|
 | [EL3Z0416UCS-MPWIR](../EL3Z0416UCS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 4-10mm | 200 ~ ∞ | F1.6 | 1/1.8 | CS | — | LensConnect Series | https://www.computar.com/series/lensconnect|
 | [EL6Z0915UCS-MPWIR](../EL6Z0915UCS-MPWIR/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 9-50mm | 3000 ~ ∞ | F1.5 | 1/1.8 | CS | — | LensConnect Series | https://www.computar.com/series/lensconnect|
 | [M6Z1212-3S](../M6Z1212-3S/README.md) | Computar | Zoom | 줌 렌즈 (Zoom) | 12.5-75mm | — | F1.2 | 2/3 | C | — | LensConnect ML Series | https://www.computar.com/series/lensconnect-ml-series|
