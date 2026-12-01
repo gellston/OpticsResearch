@@ -6,7 +6,7 @@
 제조사: 'Computar'
 렌즈타입: 'CCTV(일반) 렌즈 (CCTV)'
 배율: null
-WD_mm: null
+WD_mm: '150 ~ ∞'
 FOV: '카메라 + 렌즈 조합 시 산출'
 마운트: 'C'
 이미지서클: '2/3'
@@ -19,7 +19,7 @@ Optical_Resolution: null
 
 # 렌즈 · M1228-MPX
 
-> **요약** | Computar · CCTV(일반) 렌즈 · 12mm · F/2.8 · C-Mount
+> **요약** | Computar · CCTV(일반) 렌즈 · WD 150 ~ ∞ mm · 12mm · F/2.8 · C-Mount
 
 ## 렌즈 타입
 
@@ -35,7 +35,7 @@ Optical_Resolution: null
 | 해상도 | — |
 | 초점거리 | 12mm |
 | 배율 | — |
-| WD (mm) | — |
+| WD (mm) | 150 ~ ∞ |
 | FOV | 카메라 + 렌즈 조합 시 산출 |
 | Optical Resolution (광학 분해능) | — |
 | F/# | 2.8 |
@@ -55,6 +55,7 @@ Optical_Resolution: null
 | 초점거리 | 12mm |
 | F/# | 2.8 |
 | 배율 | — |
+| WD (mm) | 150 ~ ∞ |
 | 이미지 서클 | 2/3 |
 | 마운트 | C |
 | 설명(원문) | 2/3" 12mm F2.8 shock-resistant, anti-vibration Lens for Type 16 Megapixel cameras (C-Mount) |
@@ -64,7 +65,7 @@ Optical_Resolution: null
 - **FOV** = 센서 사이즈(mm) ÷ 배율. 배율이 범위로 표기된 렌즈는 WD에 따라 FOV도 범위로 변합니다.
 - **시스템 분해능** = 픽셀 사이즈(µm) ÷ 배율. 렌즈의 광학 분해능이 이를 충족해야 합니다.
 - **WD**는 렌즈 전면에서 촬영 대상까지의 거리이며, O/I(Overall Length)와 함께 기구 설계에 사용합니다.
-- 이 렌즈: 배율 **—**, 초점거리 **12mm**, 이미지 서클 **2/3**, 마운트 **C**
+- 이 렌즈: 배율 **—**, WD **150 ~ ∞ mm**, 초점거리 **12mm**, 이미지 서클 **2/3**, 마운트 **C**
 
 ## 다운로드 · 출처
 
