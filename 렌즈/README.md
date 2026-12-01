@@ -18,12 +18,12 @@
 | 소분류 | 종수 | 상세 문서 | 인덱스 |
 | --- | ---: | ---: | --- |
 | Accessory (Lens) | 7 | 7 | [fainstec](_인덱스/Fainstec.md) |
-| CCTV | 563 | 563 | [fainstec](_인덱스/Fainstec.md)  · [Computar](_인덱스/Computar.md) | |
+| CCTV | 563 | 563 | [fainstec](_인덱스/Fainstec.md)  · [Computar](_인덱스/Computar.md) |  · [Computar](_인덱스/Computar.md)  · [Computar](_인덱스/Computar.md) |
 | Focus Tunable Lens | 8 | 8 | [fainstec](_인덱스/Fainstec.md) |
-| Macro & Line Scan | 146 | 146 | [fainstec](_인덱스/Fainstec.md)  · [Computar](_인덱스/Computar.md) | |
+| Macro & Line Scan | 146 | 146 | [fainstec](_인덱스/Fainstec.md)  · [Computar](_인덱스/Computar.md) |  · [Computar](_인덱스/Computar.md)  · [Computar](_인덱스/Computar.md) |
 | Microscope CCD Unit | 15 | 15 | [fainstec](_인덱스/Fainstec.md) |
-| Telecentric | 1127 | 1127 | [fainstec](_인덱스/Fainstec.md)  · [Computar](_인덱스/Computar.md) | |
-| Zoom | 48 | 48 | [fainstec](_인덱스/Fainstec.md)  · [Computar](_인덱스/Computar.md) | |
+| Telecentric | 1127 | 1127 | [fainstec](_인덱스/Fainstec.md)  · [Computar](_인덱스/Computar.md) |  · [Computar](_인덱스/Computar.md)  · [Computar](_인덱스/Computar.md) |
+| Zoom | 48 | 48 | [fainstec](_인덱스/Fainstec.md)  · [Computar](_인덱스/Computar.md) |  · [Computar](_인덱스/Computar.md)  · [Computar](_인덱스/Computar.md) |
 
 ## 상세 문서
 

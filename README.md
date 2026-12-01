@@ -123,6 +123,12 @@ OpticsResearch/
 - **Computar (CBC Group)** — https://www.computar.com (2026-11-23 추가 · **렌즈 187**)
   - 시리즈 목록: `https://www.computar.com/product-series` — 24개 시리즈 페이지
   - 모델 카드의 `description` 문자열에서 해상도·센서 포맷·초점거리·F번호·마운트를 추출했습니다.
+- **Computar (CBC Group)** — https://www.computar.com (2026-11-23 추가 · **렌즈 187**)
+  - 시리즈 목록: `https://www.computar.com/product-series` — 24개 시리즈 페이지
+  - 모델 카드의 `description` 문자열에서 해상도·센서 포맷·초점거리·F번호·마운트를 추출했습니다.
+- **Computar (CBC Group)** — https://www.computar.com (2026-11-23 추가 · **렌즈 187**)
+  - 시리즈 목록: `https://www.computar.com/product-series` — 24개 시리즈 페이지
+  - 모델 카드의 `description` 문자열에서 해상도·센서 포맷·초점거리·F번호·마운트를 추출했습니다.
 - (이후 추가될 출처는 이 목록에 추가합니다)
 
 ## 다른 회사 정보 추가 시 규칙
