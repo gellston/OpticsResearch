@@ -1,21 +1,21 @@
 ---
 유형: '루트 인덱스'
 프로젝트: '광학정보모음집 — 광학계(카메라·렌즈·조명·조명컨트롤러) 부품 정보 정리'
-총수집품수: 4235
-상세문서수: 4235
+총수집품수: 4422
+상세문서수: 4422
 수집일: '2026-11-23'
-수록출처: 'fainstec.com · crevis.co.kr · vieworks.com · altsystem.co.kr · lfine.co.kr · baslerweb.com · ccs-grp.com · ia.omron.com'
+수록출처: 'fainstec.com · crevis.co.kr · vieworks.com · altsystem.co.kr · lfine.co.kr · baslerweb.com · ccs-grp.com · ia.omron.com · computar.com'
 수용범위: '제조사·유통사 무관 — 새 출처는 대분류·필수 필드·문서 형식을 동일하게 유지해 추가'
 ---
 
 # 광학정보모음집 — 카메라 · 렌즈 · 조명 · 조명컨트롤러
 
-> **요약** | 머신비전 광학계 부품 **4235종** 수집 (fainstec 3215 + CREVIS 99 + Vieworks 183 + 알트시스템 115 + 엘파인 58 + **Basler 465 + CCS 76 + Omron 24**) → 전 모델 **4235종**에 모델명 폴더 + README 상세 문서 보유
+> **요약** | 머신비전 광학계 부품 **4422종** 수집 (fainstec 3,215 + Basler 465 + CREVIS 99 + Vieworks 183 + 알트시스템 115 + CCS 76 + 엘파인 58 + Omron 24 + **Computar 187**) → 전 모델 **4422종**에 모델명 폴더 + README 상세 문서 보유
 
 ## 이 광학정보모음집에 대하여
 
 - **범위**: 카메라 · 렌즈 · 조명(발광 소자) · 조명컨트롤러(광원·구동 장치) 네 대분류의 광학계 부품 사양과 조합·선정 기준을 모아 두는 **광학정보 모음집**입니다.
-- **수록 출처**: 현재 **8개 출처**의 자료를 모아 두었습니다 — **화인스텍(fainstec)** · **크래비스(CREVIS)** · **뷰웍스(Vieworks)** · **알트시스템(Altsystem)** · **엘파인(Lfine)** · **바슬러(Basler)** · **CCS** · **오므론(Omron)**. 출처별 상세는 하단 [현재 수록 출처](#현재-수록-출처-참고-기업)를 참조합니다.
+- **수록 출처**: 현재 **9개 출처**의 자료를 모아 두었습니다 — **화인스텍(fainstec)** · **크래비스(CREVIS)** · **뷰웍스(Vieworks)** · **알트시스템(Altsystem)** · **엘파인(Lfine)** · **바슬러(Basler)** · **CCS** · **오므론(Omron)** · ** 컴퓨타(Computar)**. 출처별 상세는 하단 [현재 수록 출처](#현재-수록-출처-참고-기업)를 참조합니다.
 - **다른 기업의 자료도 수용**: 특정 회사 전용이 아닙니다. 다른 제조사/공급처의 광학계 정보도 이 모음집에 **지속 추가**되며, 추가 시에도 대분류·필수 필드·문서 형식은 동일하게 유지합니다.
 - **구조**: `대분류/모델명/README.md` — frontmatter(검색용 키워드) → 요약 → 핵심 사양 → 전체 사양 → 조합 참고 → 출처 순.
 - **출처 표기**: 각 문서의 frontmatter `출처` URL과 본문의 링크가 원본 페이지를 가리킵니다. 도면·사양서 PDF 링크는 원본 그대로 유지합니다.
@@ -25,7 +25,7 @@
 | 대분류 | 총 종수 | 상세 문서 | README |
 | --- | ---: | ---: | --- |
 | 카메라 | 2131 | 2131 | [카메라 README](카메라/README.md) |
-| 렌즈 | 1727 | 1727 | [렌즈 README](렌즈/README.md) |
+| 렌즈 | 1914 | 1914 | [렌즈 README](렌즈/README.md) |
 | 조명 | 273 | 273 | [조명 README](조명/README.md) |
 | 조명컨트롤러 | 104 | 104 | [조명컨트롤러 README](조명컨트롤러/README.md) |
 
@@ -120,6 +120,9 @@ OpticsResearch/
   - FLV 계열: `https://www.ia.omron.com/products/family/3279/`
   - FL 계열: `https://www.ia.omron.com/products/family/3040/`
   - `ia.omron.com`은 차단(403)이라 **Wayback Machine 스냅샷**(2026-08-12)에서 수집했습니다.
+- **Computar (CBC Group)** — https://www.computar.com (2026-11-23 추가 · **렌즈 187**)
+  - 시리즈 목록: `https://www.computar.com/product-series` — 24개 시리즈 페이지
+  - 모델 카드의 `description` 문자열에서 해상도·센서 포맷·초점거리·F번호·마운트를 추출했습니다.
 - (이후 추가될 출처는 이 목록에 추가합니다)
 
 ## 다른 회사 정보 추가 시 규칙
