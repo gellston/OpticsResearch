@@ -1,30 +1,31 @@
 ---
 유형: '인덱스'
 대분류: '카메라'
-제품수: 2131
-상세문서수: 2131
-소분류: 'Area Scan, CIS, Line Scan, TDI Line Scan, Smart Camera, SWIR, Polarization, 3CMOS'
+제품수: 2313
+상세문서수: 2313
+소분류: 'Area Scan, CIS, Line Scan, TDI Line Scan, Smart Camera, SWIR, Polarization, 3CMOS, Infrared'
 수집일: '2026-11-23'
-출처: 'fainstec.com · crevis.co.kr · vieworks.com · baslerweb.com'
-출처사이트: 'fainstec.com, crevis.co.kr, vieworks.com'
+출처: 'fainstec.com · crevis.co.kr · vieworks.com · baslerweb.com · teledynevisionsolutions.com'
+출처사이트: 'fainstec.com, crevis.co.kr, vieworks.com, teledynevisionsolutions.com'
 ---
 
 # 카메라
 
-> **요약** | 총 **2131종** 수집 · 전 **2131종** 상세 문서화
+> **요약** | 총 **2313종** 수집 · 전 **2313종** 상세 문서화
 
 ## 소분류 구성
 
 | 소분류 | 종수 | 상세 문서 | 인덱스 |
 | --- | ---: | ---: | --- |
-| Area Scan | 1812 | 1812 | [fainstec](_인덱스/Fainstec.md) · [CREVIS](_인덱스/CREVIS.md) · [Vieworks](_인덱스/Vieworks.md) · **[Basler](_인덱스/Basler.md)** |
+| Area Scan | 1915 | 1915 |1812 · **[Teledyne DALSA](_인덱스/Teledyne DALSA.md)**
 | CIS | 3 | 3 | [fainstec](_인덱스/Fainstec.md) |
-| Line Scan | 244 | 244 | [fainstec](_인덱스/Fainstec.md) · [CREVIS](_인덱스/CREVIS.md) · [Vieworks](_인덱스/Vieworks.md) · **[Basler](_인덱스/Basler.md)** |
-| TDI Line Scan | 50 | 50 | [Vieworks](_인덱스/Vieworks.md) |
+| Line Scan | 311 | 311 |244 · **[Teledyne DALSA](_인덱스/Teledyne DALSA.md)**
+| TDI Line Scan | 60 | 60 |50 · **[Teledyne DALSA](_인덱스/Teledyne DALSA.md)**
 | Smart Camera | 11 | 11 | [fainstec](_인덱스/Fainstec.md) |
 | SWIR | 6 | 6 | [CREVIS](_인덱스/CREVIS.md) |
 | Polarization | 4 | 4 | [CREVIS](_인덱스/CREVIS.md) |
 | 3CMOS | 1 | 1 | [CREVIS](_인덱스/CREVIS.md) |
+| Infrared | 2 | 2 | **[Teledyne DALSA](_인덱스/Teledyne DALSA.md)** |
 
 ## 상세 문서
 
