@@ -1,21 +1,21 @@
 ---
 유형: '루트 인덱스'
 프로젝트: '광학정보모음집 — 광학계(카메라·렌즈·조명·조명컨트롤러) 부품 정보 정리'
-총수집품수: 4604
-상세문서수: 4604
+총수집품수: 4644
+상세문서수: 4644
 수집일: '2026-11-23'
-수록출처: 'fainstec.com · crevis.co.kr · vieworks.com · altsystem.co.kr · lfine.co.kr · baslerweb.com · ccs-grp.com · ia.omron.com · computar.com · teledynevisionsolutions.com'
+수록출처: 'fainstec.com · crevis.co.kr · vieworks.com · altsystem.co.kr · lfine.co.kr · baslerweb.com · ccs-grp.com · ia.omron.com · computar.com · teledynevisionsolutions.com · cognex.com'
 수용범위: '제조사·유통사 무관 — 새 출처는 대분류·필수 필드·문서 형식을 동일하게 유지해 추가'
 ---
 
 # 광학정보모음집 — 카메라 · 렌즈 · 조명 · 조명컨트롤러
 
-> **요약** | 머신비전 광학계 부품 **4604종** 수집 (fainstec 3,215 + Basler 465 + CREVIS 99 + Vieworks 183 + 알트시스템 115 + CCS 76 + 엘파인 58 + Omron 24 + **Computar 187 + Teledyne DALSA 182**) → 전 모델 **4604종**에 모델명 폴더 + README 상세 문서 보유
+> **요약** | 머신비전 광학계 부품 **4644종** 수집 (fainstec 3,215 + Basler 465 + CREVIS 99 + Vieworks 183 + 알트시스템 115 + CCS 76 + 엘파인 58 + Omron 24 + **Computar 187 + Teledyne DALSA 182 + Cognex 40**) → 전 모델 **4644종**에 모델명 폴더 + README 상세 문서 보유
 
 ## 이 광학정보모음집에 대하여
 
 - **범위**: 카메라 · 렌즈 · 조명(발광 소자) · 조명컨트롤러(광원·구동 장치) 네 대분류의 광학계 부품 사양과 조합·선정 기준을 모아 두는 **광학정보 모음집**입니다.
-- **수록 출처**: 현재 **10개 출처**의 자료를 모아 두었습니다 — **화인스텍(fainstec)** · **크래비스(CREVIS)** · **뷰웍스(Vieworks)** · **알트시스템(Altsystem)** · **엘파인(Lfine)** · **바슬러(Basler)** · **CCS** · **오므론(Omron)** · ** 컴퓨타(Computar)** · **텔레다인 DALSA(Teledyne DALSA)**. 출처별 상세는 하단 [현재 수록 출처](#현재-수록-출처-참고-기업)를 참조합니다.
+- **수록 출처**: 현재 **11개 출처**의 자료를 모아 두었습니다 — **화인스텍(fainstec)** · **크래비스(CREVIS)** · **뷰웍스(Vieworks)** · **알트시스템(Altsystem)** · **엘파인(Lfine)** · **바슬러(Basler)** · **CCS** · **오므론(Omron)** · ** 컴퓨타(Computar)** · **텔레다인 DALSA(Teledyne DALSA)** · **코그넥스(Cognex)**. 출처별 상세는 하단 [현재 수록 출처](#현재-수록-출처-참고-기업)를 참조합니다.
 - **다른 기업의 자료도 수용**: 특정 회사 전용이 아닙니다. 다른 제조사/공급처의 광학계 정보도 이 모음집에 **지속 추가**되며, 추가 시에도 대분류·필수 필드·문서 형식은 동일하게 유지합니다.
 - **구조**: `대분류/모델명/README.md` — frontmatter(검색용 키워드) → 요약 → 핵심 사양 → 전체 사양 → 조합 참고 → 출처 순.
 - **출처 표기**: 각 문서의 frontmatter `출처` URL과 본문의 링크가 원본 페이지를 가리킵니다. 도면·사양서 PDF 링크는 원본 그대로 유지합니다.
@@ -24,7 +24,7 @@
 
 | 대분류 | 총 종수 | 상세 문서 | README |
 | --- | ---: | ---: | --- |
-| 카메라 | 2313 | 2313 | [카메라 README](카메라/README.md) |
+| 카메라 | 2353 | 2353 | [카메라 README](카메라/README.md) |
 | 렌즈 | 1914 | 1914 | [렌즈 README](렌즈/README.md) |
 | 조명 | 273 | 273 | [조명 README](조명/README.md) |
 | 조명컨트롤러 | 104 | 104 | [조명컨트롤러 README](조명컨트롤러/README.md) |
@@ -127,3 +127,7 @@ OpticsResearch/
   - 카테고리: `https://www.teledynevisionsolutions.com/categories/cameras/` (2D Area · 1D Line/TDI · GigE · USB3 · CoaXPress · Camera Link · CLHS · Infrared)
   - 제품 페이지의 **시리즈 속성 표 + 모델 스펙 표**에서 182종 수집 (Area 103 · Line 67 · TDI 10 · Infrared 2)
   - 구 DALSA · FLIR · Adimec 통합 후 **Teledyne Vision Solutions** 브랜드입니다.
+- **코그넥스 (Cognex)** — https://www.cognex.com (2026-11-23 추가 · **스마트 카메라 40**)
+  - In-Sight 2D 비전시스템: `https://www.cognex.com/en/products/2d-machine-vision-systems` (2800 · 3800 · 3900 · 7000 · 8000 · 8900 · 9000 시리즈)
+  - 3D: `.../3d-machine-vision-systems` (In-Sight L38 · L68 레이저 변위 · 3D-A5000)
+  - `cognex.com`은 **Vercel 봇 차단(429)**, 아카이브 사본도 없어 **실제 브라우저**로 수집했습니다.
